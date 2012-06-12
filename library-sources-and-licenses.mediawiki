@@ -5,5 +5,5 @@ This page lists the libraries used in Thera-Pi with their version, license and s
 |-
 | Bouncy Castle || cryptography || 1.46 (jdk16-145) || 1.47 || adaptation of the MIT X11 License http://www.bouncycastle.org/licence.html || http://www.bouncycastle.org ||
 |-
-| iText || PDF generator || 2.1.6 || 5.2.1 || LGPL 2.0 / MPL 1.1 (2.1.6) AGPL (current) || http://itextpdf.com/ http://sourceforge.net/projects/itext/ http://olex.openlogic.com/packages/itext/2.1.6 || version 2.1.6 hard to find
+| iText || PDF generator || 2.1.6 || 2.1.7, 5.2.1 || LGPL 2.0 / MPL 1.1 (<= 2.1.6) AGPL (>= 5.0.0) || http://itextpdf.com/ http://sourceforge.net/projects/itext/ http://olex.openlogic.com/packages/itext/2.1.6 || version 2.1.6 hard to find
 |}
