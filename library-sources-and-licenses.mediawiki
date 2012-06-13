@@ -33,4 +33,5 @@ This page lists the libraries used in Thera-Pi with their version, license and s
 |-
 | -ssl || ? || ?
 |-
+| DJ Native Swing || Browser-, Flash-Integration... || ? (<0.9.8?) || 1.0.1, 0.9.8 || LGPL v2.1 || http://sourceforge.net/projects/djproject/files/DJ%20Native%20Swing/ || OS dependent (Windows 32 bit)
 |}
