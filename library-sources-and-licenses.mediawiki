@@ -48,4 +48,6 @@ This page lists the libraries used in Thera-Pi with their version, license and s
 | Java Media Framework (JMF) || audio/video play and capture || ? || 2.1.1e || Oracle Binary Code License Agreement for Java SE and JavaFX Technologies || http://www.oracle.com/technetwork/java/javase/tech/index-jsp-140239.html ||
 |-
 | Java Native Access (JNA) || calling native libraries || 3.2.4 || 3.4.1, 3.4.0 || LGPL, version 2.1 || https://github.com/twall/jna ||
+|-
+| JNA examples? jna_WindowUtils.jar || ? || ? || ? || LGPL, version 2.1 ? || ? ||
 |}
