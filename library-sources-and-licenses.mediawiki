@@ -9,31 +9,39 @@ This page lists the libraries used in Thera-Pi with their version, license and s
 |-
 | OpenCard Framework BaseOCF || chip card reader support || 2.1? || ? || OPEN CARD CONSORTIUM SOURCE LICENSE || http://www.openscdp.org/ocf/index.html ||
 |-
-| Apache Commons: commons-... || various || * || * || Apache License v2.0 || http://commons.apache.org/ ||
+| Apache Commons: commons-... || various || &darr; || &darr; || Apache License v2.0 || http://commons.apache.org/ ||
 |-
-| -beanutils || ? || 1.8.0
+| -beanutils || ? || 1.8.0 || ? || &uarr; || &uarr; ||
 |-
-| -codec || ? || 1.3
+| -codec || ? || 1.3 || ? || &uarr; || &uarr; ||
 |-
-| -collections || ? || 3.2.1
+| -collections || ? || 3.2.1 || ? || &uarr; || &uarr; ||
 |-
-| -digester || ? || 1.7
+| -digester || ? || 1.7 || ? || &uarr; || &uarr; ||
 |-
-| -javaflow || ? || 20060411
+| -javaflow || ? || 20060411 || ? || &uarr; || &uarr; ||
 |-
-| -lang || ? || 2.4
+| -lang || ? || 2.4 || ? || &uarr; || &uarr; ||
 |-
-| -logging || ? || 1.1.1
+| -logging || ? || 1.1.1 || ? || &uarr; || &uarr; ||
 |-
-| -logging || ? || 1.1
+| -logging || ? || 1.1 || ? || &uarr; || &uarr; ||
 |-
-| -net || ? || 2.0
+| -net || ? || 2.0 || ? || &uarr; || &uarr; ||
 |-
-| -net-ftp || ? || 2.0
+| -net-ftp || ? || 2.0 || ? || &uarr; || &uarr; ||
 |-
-| -ssl || ? || ?
+| -ssl || ? || ? || ? || &uarr; || &uarr; ||
 |-
 | DJ Native Swing || Browser-, Flash-Integration... || ? (&lt;0.9.8?) || 1.0.1, 0.9.8 || LGPL v2.1 || http://sourceforge.net/projects/djproject/files/DJ%20Native%20Swing/ || OS dependent (Windows 32 bit)
 |-
 | java-dbf || Simple dbf java reader and writer wrapper. || 0.9? || 1.0, 0.9 || Apache License 2.0 || http://code.google.com/p/java-dbf/ ||
+|-
+| JGoodies || Swing based user interface || &darr; || &darr; || BSD open source license http://www.opensource.org/licenses/bsd-license.html || http://www.jgoodies.com/downloads/libraries/ ||
+|-
+| forms || &uarr; || 1.2.1 / 1.3.0 ? || 1.5.1 || &uarr; || &uarr; ||
+|-
+| jgoodies-common || &uarr; || 0.9.9 || 1.3.1 || &uarr; || &uarr; ||
+|-
+| looks || &uarr; || 2.3.1 || 2.5.1 || &uarr; || &uarr; ||
 |}
