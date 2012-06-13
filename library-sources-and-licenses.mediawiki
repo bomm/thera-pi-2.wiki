@@ -49,7 +49,9 @@ This page lists the libraries used in Thera-Pi with their version, license and s
 |-
 | Java Native Access (JNA) || calling native libraries || 3.2.4 || 3.4.1, 3.4.0 || LGPL, version 2.1 || https://github.com/twall/jna ||
 |-
-| JNA examples? jna_WindowUtils.jar || ? || ? || ? || LGPL, version 2.1 ? || ? ||
+| JNA examples? jna_WindowUtils.jar || ? || ? || platform.jar 3.4.1 (?) || LGPL, version 2.1 ? || &uarr; ? ||
 |-
 | JUnit || unit testing framework (why used as part of application?) || 4.5 || 4.10 (4.11 snapshots) || Common Public License - v 1.0 || http://www.junit.org/ ||  might be incompatible with AGPL
+|-
+| mmscomputing.sane/.twain || scanner access || ? || ? || LGPL || http://code.google.com/p/openbizcard/source/detail?spec=svn103&r=103 || source missing!
 |}
