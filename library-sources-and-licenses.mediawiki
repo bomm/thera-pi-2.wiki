@@ -56,4 +56,6 @@ This page lists the libraries used in Thera-Pi with their version, license and s
 | mmscomputing.sane/.twain || scanner access || ? || ? || LGPL || http://code.google.com/p/openbizcard/source/detail?spec=svn103&r=103 || source missing!
 |-
 | edtFTPj/Free || FTP transfers ? || ? || 2.3.0 || LGPL || http://www.enterprisedt.com/products/edtftpj/ ||
+|-
+| JavaMail API (mail.jar, smtp.jar?) || Java Mail API || ? || 1.4.5 || Oracle Binary Code License Agreement for Java SE and JavaFX Technologies || http://www.oracle.com/technetwork/java/javamail/index.html ||
 |}
