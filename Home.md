@@ -1,3 +1,7 @@
 Welcome to the thera-pi-2 wiki!
 
+The program is tailored to the German health system and probably not very useful outside Germany. Currently all contributors are native German speakers, that's why these pages are written in German.
+
+Das Programm ist für das deutsche Gesundheitssystem ausgelegt und außerhalb von Deutschland vermutlich nicht besonders nützlich. Derzeit sind alle Entwickler deutschsprachig, deshalb sind diese Seiten auf deutsch geschrieben.
+
 [[Herkunft und Lizenzen der Bibliotheken]]
