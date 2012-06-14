@@ -8,7 +8,7 @@ Auf dieser Seite werden die in Thera-Pi verwendeten Bibliotheken mit Ihrer Versi
 |-
 | iText || PDF-Generator || 2.1.6 || 2.1.7, 5.2.1 || LGPL 2.0 / MPL 1.1 (&lt;= 2.1.6) AGPL (&gt;= 5.0.0) || http://itextpdf.com/ http://sourceforge.net/projects/itext/ http://olex.openlogic.com/packages/itext/2.1.6 || Version 2.1.6 auf Ursprungsseite nicht mehr verfügbar
 |-
-| OpenCard Framework BaseOCF || Anbindung Chipkaretenleser || 2.1? || ? || OPEN CARD CONSORTIUM SOURCE LICENSE, ähnlich Common Public License || http://www.openscdp.org/ocf/index.html || möglicherweise inkompatibel mit AGPL
+| OpenCard Framework BaseOCF || Anbindung Chipkartenleser || 2.1? || ? || OPEN CARD CONSORTIUM SOURCE LICENSE, ähnlich Common Public License || http://www.openscdp.org/ocf/index.html || möglicherweise inkompatibel mit AGPL
 |-
 | Apache Commons: commons-... || Verschiedenes || &darr; || &darr; || Apache License v2.0 || http://commons.apache.org/ ||
 |-
