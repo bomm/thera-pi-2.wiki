@@ -255,11 +255,6 @@ Hier ist eine Liste der Java-Dateien, die mehrfach vorkommen. Diese Dateien werd
 * DatFunk.java
  BMIRechner/src/Tools/DatFunk.java
  FahrdienstExporter/src/tools/DatFunk.java
-
-* datFunk.java
- GeburtstagsBriefe/src/gBriefe/datFunk.java
-
-* DatFunk.java
  LVAEntlassmitteilung/src/lvaEntlassmitteilung/DatFunk.java
  Nebraska/src/org/thera_pi/nebraska/gui/utils/DatFunk.java
  Nebraska/src/utils/DatFunk.java
@@ -277,6 +272,7 @@ Hier ist eine Liste der Java-Dateien, die mehrfach vorkommen. Diese Dateien werd
 
 * datFunk.java
  TheraPiHilfe/src/therapiHilfe/datFunk.java
+ GeburtstagsBriefe/src/gBriefe/datFunk.java
 
 * DatumTableCellEditor.java
  OffenePosten/src/Tools/DatumTableCellEditor.java
