@@ -1,7 +1,7 @@
 Hier ist eine Liste der Java-Dateien, die mehrfach vorkommen. Diese Dateien werden im Branch <tt>commoncode1</tt> vereinheitlicht.
 
 {|
-! Anzahl !! unterschiedlich || Datei !! Projekte !! erledigt
+! Anzahl !! unterschiedlich || Datei !! Projekte !! erledigt / Bemerkung
 |-
 | 27 || 19 || INIFile.java || ArztBaustein BMIRechner FahrdienstExporter GeburtstagsBriefe Libraries LVAEntlassmitteilung Nebraska Nebraska OffenePosten OpRgaf PDFLoader PiTool Reha301 RehaBillEdit RehaKassenbuch RehaMail RehaSql Reha RehaStatistik RehaUrlaub RehaWissen SMSService TextB TheraPiDBAdmin TheraPiHilfe TheraPi TheraPiUpdates || OK
 |-
@@ -9,7 +9,7 @@ Hier ist eine Liste der Java-Dateien, die mehrfach vorkommen. Diese Dateien werd
 |-
 | 19 || 11 || StringTools.java || ArztBaustein BMIRechner GeburtstagsBriefe LVAEntlassmitteilung Nebraska Nebraska OffenePosten OpRgaf PDFLoader Reha301 RehaBillEdit RehaKassenbuch RehaMail RehaSql Reha RehaStatistik RehaUrlaub RehaWissen TextB || OK
 |-
-| 17 || 11 || JRtaTextField.java || ArztBaustein BMIRechner LVAEntlassmitteilung Nebraska Nebraska OffenePosten OpRgaf Reha301 RehaBillEdit RehaKassenbuch RehaMail RehaSql Reha RehaStatistik RehaUrlaub RehaWissen TextB || in Arbeit
+| 17 || 11 || JRtaTextField.java || ArztBaustein BMIRechner LVAEntlassmitteilung Nebraska Nebraska OffenePosten OpRgaf Reha301 RehaBillEdit RehaKassenbuch RehaMail RehaSql Reha RehaStatistik RehaUrlaub RehaWissen TextB || in Arbeit; setBorder() in Nebraska
 |-
 | 17 || 8 || IntegerTools.java || ArztBaustein BMIRechner LVAEntlassmitteilung Nebraska Nebraska OffenePosten OpRgaf Reha301 RehaBillEdit RehaKassenbuch RehaMail RehaSql Reha RehaStatistik RehaUrlaub RehaWissen TextB || 
 |-
