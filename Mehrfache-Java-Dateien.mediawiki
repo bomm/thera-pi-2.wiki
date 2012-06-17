@@ -3,197 +3,197 @@ Hier ist eine Liste der Java-Dateien, die mehrfach vorkommen. Diese Dateien werd
 {|
 ! Anzahl !! unterschiedlich || Datei !! Projekte !! erledigt
 |-
-| 27 || 19 || [[Mehrfache Java Dateien#INIFile.java|INIFile.java]] || ArztBaustein BMIRechner FahrdienstExporter GeburtstagsBriefe Libraries LVAEntlassmitteilung Nebraska Nebraska OffenePosten OpRgaf PDFLoader PiTool Reha301 RehaBillEdit RehaKassenbuch RehaMail RehaSql Reha RehaStatistik RehaUrlaub RehaWissen SMSService TextB TheraPiDBAdmin TheraPiHilfe TheraPi TheraPiUpdates || 
+| 27 || 19 || INIFile.java || ArztBaustein BMIRechner FahrdienstExporter GeburtstagsBriefe Libraries LVAEntlassmitteilung Nebraska Nebraska OffenePosten OpRgaf PDFLoader PiTool Reha301 RehaBillEdit RehaKassenbuch RehaMail RehaSql Reha RehaStatistik RehaUrlaub RehaWissen SMSService TextB TheraPiDBAdmin TheraPiHilfe TheraPi TheraPiUpdates || OK
 |-
-| 20 || 13 || [[Mehrfache Java Dateien#Verschluesseln.java|Verschluesseln.java]] || ArztBaustein GeburtstagsBriefe LVAEntlassmitteilung OffenePosten OpRgaf PDFLoader PiTool Reha301 RehaBillEdit RehaKassenbuch RehaMail RehaSql Reha RehaStatistik RehaUrlaub RehaWissen TextB TheraPiDBAdmin TheraPiHilfe TheraPiUpdates || 
+| 20 || 13 || Verschluesseln.java || ArztBaustein GeburtstagsBriefe LVAEntlassmitteilung OffenePosten OpRgaf PDFLoader PiTool Reha301 RehaBillEdit RehaKassenbuch RehaMail RehaSql Reha RehaStatistik RehaUrlaub RehaWissen TextB TheraPiDBAdmin TheraPiHilfe TheraPiUpdates || OK
 |-
-| 19 || 11 || [[Mehrfache Java Dateien#StringTools.java|StringTools.java]] || ArztBaustein BMIRechner GeburtstagsBriefe LVAEntlassmitteilung Nebraska Nebraska OffenePosten OpRgaf PDFLoader Reha301 RehaBillEdit RehaKassenbuch RehaMail RehaSql Reha RehaStatistik RehaUrlaub RehaWissen TextB || 
+| 19 || 11 || StringTools.java || ArztBaustein BMIRechner GeburtstagsBriefe LVAEntlassmitteilung Nebraska Nebraska OffenePosten OpRgaf PDFLoader Reha301 RehaBillEdit RehaKassenbuch RehaMail RehaSql Reha RehaStatistik RehaUrlaub RehaWissen TextB || OK
 |-
-| 17 || 11 || [[Mehrfache Java Dateien#JRtaTextField.java|JRtaTextField.java]] || ArztBaustein BMIRechner LVAEntlassmitteilung Nebraska Nebraska OffenePosten OpRgaf Reha301 RehaBillEdit RehaKassenbuch RehaMail RehaSql Reha RehaStatistik RehaUrlaub RehaWissen TextB || 
+| 17 || 11 || JRtaTextField.java || ArztBaustein BMIRechner LVAEntlassmitteilung Nebraska Nebraska OffenePosten OpRgaf Reha301 RehaBillEdit RehaKassenbuch RehaMail RehaSql Reha RehaStatistik RehaUrlaub RehaWissen TextB || 
 |-
-| 17 || 8 || [[Mehrfache Java Dateien#IntegerTools.java|IntegerTools.java]] || ArztBaustein BMIRechner LVAEntlassmitteilung Nebraska Nebraska OffenePosten OpRgaf Reha301 RehaBillEdit RehaKassenbuch RehaMail RehaSql Reha RehaStatistik RehaUrlaub RehaWissen TextB || 
+| 17 || 8 || IntegerTools.java || ArztBaustein BMIRechner LVAEntlassmitteilung Nebraska Nebraska OffenePosten OpRgaf Reha301 RehaBillEdit RehaKassenbuch RehaMail RehaSql Reha RehaStatistik RehaUrlaub RehaWissen TextB || 
 |-
-| 16 || 7 || [[Mehrfache Java Dateien#JCompTools.java|JCompTools.java]] || ArztBaustein BMIRechner ICDSuche Nebraska Nebraska OffenePosten OpRgaf Reha301 RehaBillEdit RehaKassenbuch RehaMail RehaSql Reha RehaUrlaub TextB TheraPiUpdates || 
+| 16 || 7 || JCompTools.java || ArztBaustein BMIRechner ICDSuche Nebraska Nebraska OffenePosten OpRgaf Reha301 RehaBillEdit RehaKassenbuch RehaMail RehaSql Reha RehaUrlaub TextB TheraPiUpdates || 
 |-
-| 16 || 10 || [[Mehrfache Java Dateien#DatFunk.java|DatFunk.java]] || BMIRechner FahrdienstExporter LVAEntlassmitteilung Nebraska Nebraska OffenePosten OpRgaf PDFLoader Reha301 RehaBillEdit RehaKassenbuch RehaMail RehaSql Reha RehaStatistik RehaUrlaub || 
+| 16 || 10 || DatFunk.java || BMIRechner FahrdienstExporter LVAEntlassmitteilung Nebraska Nebraska OffenePosten OpRgaf PDFLoader Reha301 RehaBillEdit RehaKassenbuch RehaMail RehaSql Reha RehaStatistik RehaUrlaub || 
 |-
-| 15 || 15 || [[Mehrfache Java Dateien#SqlInfo.java|SqlInfo.java]] || ArztBaustein ICDSuche OffenePosten OpRgaf PDFLoader Reha301 RehaBillEdit RehaKassenbuch RehaMail RehaSql Reha RehaStatistik RehaUrlaub TextB TheraPiUpdates || 
+| 15 || 15 || SqlInfo.java || ArztBaustein ICDSuche OffenePosten OpRgaf PDFLoader Reha301 RehaBillEdit RehaKassenbuch RehaMail RehaSql Reha RehaStatistik RehaUrlaub TextB TheraPiUpdates || 
 |-
-| 13 || 5 || [[Mehrfache Java Dateien#ButtonTools.java|ButtonTools.java]] || Nebraska Nebraska OffenePosten OpRgaf Reha301 RehaBillEdit RehaKassenbuch RehaMail RehaSql Reha RehaStatistik RehaUrlaub TheraPiDBAdmin || 
+| 13 || 5 || ButtonTools.java || Nebraska Nebraska OffenePosten OpRgaf Reha301 RehaBillEdit RehaKassenbuch RehaMail RehaSql Reha RehaStatistik RehaUrlaub TheraPiDBAdmin || 
 |-
-| 11 || 11 || [[Mehrfache Java Dateien#OOTools.java|OOTools.java]] || ArztBaustein OffenePosten OpRgaf Reha301 RehaBillEdit RehaKassenbuch RehaMail RehaSql Reha RehaStatistik RehaUrlaub || 
+| 11 || 11 || OOTools.java || ArztBaustein OffenePosten OpRgaf Reha301 RehaBillEdit RehaKassenbuch RehaMail RehaSql Reha RehaStatistik RehaUrlaub || 
 |-
-| 11 || 5 || [[Mehrfache Java Dateien#JRtaCheckBox.java|JRtaCheckBox.java]] || Nebraska Nebraska OffenePosten OpRgaf Reha301 RehaBillEdit RehaKassenbuch RehaMail RehaSql Reha RehaUrlaub || 
+| 11 || 5 || JRtaCheckBox.java || Nebraska Nebraska OffenePosten OpRgaf Reha301 RehaBillEdit RehaKassenbuch RehaMail RehaSql Reha RehaUrlaub || 
 |-
-| 10 || 3 || [[Mehrfache Java Dateien#TableTool.java|TableTool.java]] || ArztBaustein OffenePosten OpRgaf Reha301 RehaBillEdit RehaKassenbuch RehaMail RehaSql Reha RehaUrlaub || 
+| 10 || 3 || TableTool.java || ArztBaustein OffenePosten OpRgaf Reha301 RehaBillEdit RehaKassenbuch RehaMail RehaSql Reha RehaUrlaub || 
 |-
-| 10 || 3 || [[Mehrfache Java Dateien#MitteRenderer.java|MitteRenderer.java]] || Nebraska OffenePosten OpRgaf Reha301 RehaBillEdit RehaKassenbuch RehaMail RehaSql Reha RehaUrlaub || 
+| 10 || 3 || MitteRenderer.java || Nebraska OffenePosten OpRgaf Reha301 RehaBillEdit RehaKassenbuch RehaMail RehaSql Reha RehaUrlaub || 
 |-
-| 10 || 6 || [[Mehrfache Java Dateien#JRtaComboBox.java|JRtaComboBox.java]] || BMIRechner LVAEntlassmitteilung OffenePosten OpRgaf Reha301 RehaKassenbuch RehaMail RehaSql Reha RehaUrlaub || 
+| 10 || 6 || JRtaComboBox.java || BMIRechner LVAEntlassmitteilung OffenePosten OpRgaf Reha301 RehaKassenbuch RehaMail RehaSql Reha RehaUrlaub || 
 |-
-| 9 || 3 || [[Mehrfache Java Dateien#DoubleTableCellRenderer.java|DoubleTableCellRenderer.java]] || OffenePosten OpRgaf Reha301 RehaBillEdit RehaKassenbuch RehaMail RehaSql Reha RehaUrlaub || 
+| 9 || 3 || DoubleTableCellRenderer.java || OffenePosten OpRgaf Reha301 RehaBillEdit RehaKassenbuch RehaMail RehaSql Reha RehaUrlaub || 
 |-
-| 9 || 5 || [[Mehrfache Java Dateien#DblCellEditor.java|DblCellEditor.java]] || OffenePosten OpRgaf Reha301 RehaBillEdit RehaKassenbuch RehaMail RehaSql Reha RehaUrlaub || 
+| 9 || 5 || DblCellEditor.java || OffenePosten OpRgaf Reha301 RehaBillEdit RehaKassenbuch RehaMail RehaSql Reha RehaUrlaub || 
 |-
-| 9 || 8 || [[Mehrfache Java Dateien#DateInputVerifier.java|DateInputVerifier.java]] || OffenePosten OffenePosten OffenePosten OpRgaf RehaBillEdit RehaKassenbuch RehaMail RehaSql Reha || 
+| 9 || 8 || DateInputVerifier.java || OffenePosten OffenePosten OffenePosten OpRgaf RehaBillEdit RehaKassenbuch RehaMail RehaSql Reha || 
 |-
-| 8 || 3 || [[Mehrfache Java Dateien#RezTools.java|RezTools.java]] || OffenePosten Reha301 RehaBillEdit RehaKassenbuch RehaMail RehaSql Reha RehaUrlaub || 
+| 8 || 3 || RezTools.java || OffenePosten Reha301 RehaBillEdit RehaKassenbuch RehaMail RehaSql Reha RehaUrlaub || 
 |-
-| 8 || 7 || [[Mehrfache Java Dateien#DateTableCellEditor.java|DateTableCellEditor.java]] || OffenePosten OffenePosten OpRgaf RehaBillEdit RehaKassenbuch RehaMail RehaSql Reha || 
+| 8 || 7 || DateTableCellEditor.java || OffenePosten OffenePosten OpRgaf RehaBillEdit RehaKassenbuch RehaMail RehaSql Reha || 
 |-
-| 8 || 7 || [[Mehrfache Java Dateien#DateFieldDocument.java|DateFieldDocument.java]] || OffenePosten OffenePosten OpRgaf RehaBillEdit RehaKassenbuch RehaMail RehaSql Reha || 
+| 8 || 7 || DateFieldDocument.java || OffenePosten OffenePosten OpRgaf RehaBillEdit RehaKassenbuch RehaMail RehaSql Reha || 
 |-
-| 7 || 5 || [[Mehrfache Java Dateien#RehaIOMessages.java|RehaIOMessages.java]] || OffenePosten OpRgaf Reha301 Reha301 RehaMail RehaSql Reha || 
+| 7 || 5 || RehaIOMessages.java || OffenePosten OpRgaf Reha301 Reha301 RehaMail RehaSql Reha || 
 |-
-| 7 || 5 || [[Mehrfache Java Dateien#JRtaRadioButton.java|JRtaRadioButton.java]] || BMIRechner Nebraska Nebraska OffenePosten OpRgaf Reha TextB || 
+| 7 || 5 || JRtaRadioButton.java || BMIRechner Nebraska Nebraska OffenePosten OpRgaf Reha TextB || 
 |-
-| 5 || 5 || [[Mehrfache Java Dateien#UIFSplitPane.java|UIFSplitPane.java]] || ArztBaustein RehaMail Reha RehaWissen TheraPiHilfe || 
+| 5 || 5 || UIFSplitPane.java || ArztBaustein RehaMail Reha RehaWissen TheraPiHilfe || 
 |-
-| 5 || 2 || [[Mehrfache Java Dateien#SocketClient.java|SocketClient.java]] || OffenePosten OpRgaf Reha301 RehaMail RehaSql || 
+| 5 || 2 || SocketClient.java || OffenePosten OpRgaf Reha301 RehaMail RehaSql || 
 |-
-| 5 || 5 || [[Mehrfache Java Dateien#RehaReverseServer.java|RehaReverseServer.java]] || OffenePosten OpRgaf Reha301 RehaMail RehaSql || 
+| 5 || 5 || RehaReverseServer.java || OffenePosten OpRgaf Reha301 RehaMail RehaSql || 
 |-
-| 4 || 4 || [[Mehrfache Java Dateien#FileTools.java|FileTools.java]] || Reha301 Reha RehaUrlaub TheraPiHilfe || 
+| 4 || 4 || FileTools.java || Reha301 Reha RehaUrlaub TheraPiHilfe || 
 |-
-| 3 || 3 || [[Mehrfache Java Dateien#SystemPreislisten.java|SystemPreislisten.java]] || Reha301 Reha RehaStatistik || 
+| 3 || 3 || SystemPreislisten.java || Reha301 Reha RehaStatistik || 
 |-
-| 3 || 2 || [[Mehrfache Java Dateien#RehaTPEventListener.java|RehaTPEventListener.java]] || Reha301 RehaMail Reha || 
+| 3 || 2 || RehaTPEventListener.java || Reha301 RehaMail Reha || 
 |-
-| 3 || 2 || [[Mehrfache Java Dateien#RehaTPEvent.java|RehaTPEvent.java]] || Reha301 RehaMail Reha || 
+| 3 || 2 || RehaTPEvent.java || Reha301 RehaMail Reha || 
 |-
-| 3 || 3 || [[Mehrfache Java Dateien#RehaTPEventClass.java|RehaTPEventClass.java]] || Reha301 RehaMail Reha || 
+| 3 || 3 || RehaTPEventClass.java || Reha301 RehaMail Reha || 
 |-
-| 3 || 3 || [[Mehrfache Java Dateien#PinPanel.java|PinPanel.java]] || Reha301 Re
-haMail Reha || 
+| 3 || 3 || PinPanel.java || Reha301 RehaMail Reha || 
 |-
-| 3 || 3 || [[Mehrfache Java Dateien#PDFTools.java|PDFTools.java]] || LVAEntlassmitteilung PDFLoader Reha || 
+| 3 || 3 || PDFTools.java || LVAEntlassmitteilung PDFLoader Reha || 
 |-
-| 3 || 2 || [[Mehrfache Java Dateien#PDFPrintPage.java|PDFPrintPage.java]] || Nebraska PDFDrucker Reha || 
+| 3 || 2 || PDFPrintPage.java || Nebraska PDFDrucker Reha || 
 |-
-| 3 || 3 || [[Mehrfache Java Dateien#PatTools.java|PatTools.java]] || OffenePosten RehaBillEdit Reha || 
+| 3 || 3 || PatTools.java || OffenePosten RehaBillEdit Reha || 
 |-
-| 3 || 3 || [[Mehrfache Java Dateien#ListenerTools.java|ListenerTools.java]] || Reha301 RehaMail Reha || 
+| 3 || 3 || ListenerTools.java || Reha301 RehaMail Reha || 
 |-
-| 3 || 2 || [[Mehrfache Java Dateien#DatumTableCellEditor.java|DatumTableCellEditor.java]] || OffenePosten OpRgaf Reha || 
+| 3 || 2 || DatumTableCellEditor.java || OffenePosten OpRgaf Reha || 
 |-
-| 3 || 2 || [[Mehrfache Java Dateien#Colors.java|Colors.java]] || Reha301 RehaMail Reha || 
+| 3 || 2 || Colors.java || Reha301 RehaMail Reha || 
 |-
-| 3 || 3 || [[Mehrfache Java Dateien#BegleitzettelDrucken.java|BegleitzettelDrucken.java]] || OffenePosten RehaBillEdit Reha || 
+| 3 || 3 || BegleitzettelDrucken.java || OffenePosten RehaBillEdit Reha || 
 |-
-| 3 || 3 || [[Mehrfache Java Dateien#AbrechnungDrucken.java|AbrechnungDrucken.java]] || OffenePosten RehaBillEdit Reha || 
+| 3 || 3 || AbrechnungDrucken.java || OffenePosten RehaBillEdit Reha || 
 |-
-| 2 || 2 || [[Mehrfache Java Dateien#ToolsDialog.java|ToolsDialog.java]] || RehaMail Reha || 
+| 2 || 2 || ToolsDialog.java || RehaMail Reha || 
 |-
-| 2 || 2 || [[Mehrfache Java Dateien#SystemEinstellungen.java|SystemEinstellungen.java]] || BMIRechner TextB || 
+| 2 || 2 || SystemEinstellungen.java || BMIRechner TextB || 
 |-
-| 2 || 2 || [[Mehrfache Java Dateien#SystemConfig.java|SystemConfig.java]] || Reha RehaWissen || 
+| 2 || 2 || SystemConfig.java || Reha RehaWissen || 
 |-
-| 2 || 2 || [[Mehrfache Java Dateien#SplashInhalt.java|SplashInhalt.java]] || RehaxSwing TheraPi || 
+| 2 || 2 || SplashInhalt.java || RehaxSwing TheraPi || 
 |-
-| 2 || 2 || [[Mehrfache Java Dateien#RWJedeIni.java|RWJedeIni.java]] || Reha TheraPiDBAdmin || 
+| 2 || 2 || RWJedeIni.java || Reha TheraPiDBAdmin || 
 |-
-| 2 || 2 || [[Mehrfache Java Dateien#RehaSmartDialog.java|RehaSmartDialog.java]] || Reha301 Reha || 
+| 2 || 2 || RehaSmartDialog.java || Reha301 Reha || 
 |-
-| 2 || 2 || [[Mehrfache Java Dateien#RehaBillPanel.java|RehaBillPanel.java]] || OffenePosten RehaBillEdit || 
+| 2 || 2 || RehaBillPanel.java || OffenePosten RehaBillEdit || 
 |-
-| 2 || 2 || [[Mehrfache Java Dateien#Rechte.java|Rechte.java]] || RehaMail Reha || 
+| 2 || 2 || Rechte.java || RehaMail Reha || 
 |-
-| 2 || 2 || [[Mehrfache Java Dateien#ReaderStart.java|ReaderStart.java]] || RehaMail Reha || 
+| 2 || 2 || ReaderStart.java || RehaMail Reha || 
 |-
-| 2 || 2 || [[Mehrfache Java Dateien#PDFDrucker.java|PDFDrucker.java]] || Nebraska PDFDrucker || 
+| 2 || 2 || PDFDrucker.java || Nebraska PDFDrucker || 
 |-
-| 2 || 2 || [[Mehrfache Java Dateien#MultiLineLabel.java|MultiLineLabel.java]] || Nebraska Nebraska || 
+| 2 || 2 || MultiLineLabel.java || Nebraska Nebraska || 
 |-
-| 2 || 2 || [[Mehrfache Java Dateien#LeistungTools.java|LeistungTools.java]] || OpRgaf Reha || 
+| 2 || 2 || LeistungTools.java || OpRgaf Reha || 
 |-
-| 2 || 2 || [[Mehrfache Java Dateien#LadeProg.java|LadeProg.java]] || PDFLoader Reha || 
+| 2 || 2 || LadeProg.java || PDFLoader Reha || 
 |-
-| 2 || 2 || [[Mehrfache Java Dateien#KTraegerTools.java|KTraegerTools.java]] || Reha301 Reha || 
+| 2 || 2 || KTraegerTools.java || Reha301 Reha || 
 |-
-| 2 || 2 || [[Mehrfache Java Dateien#KassenNeuKurz.java|KassenNeuKurz.java]] || Reha301 Reha || 
+| 2 || 2 || KassenNeuKurz.java || Reha301 Reha || 
 |-
-| 2 || 2 || [[Mehrfache Java Dateien#KassenAuswahl.java|KassenAuswahl.java]] || Reha301 Reha || 
+| 2 || 2 || KassenAuswahl.java || Reha301 Reha || 
 |-
-| 2 || 2 || [[Mehrfache Java Dateien#JLabelRenderer.java|JLabelRenderer.java]] || Nebraska Reha || 
+| 2 || 2 || JLabelRenderer.java || Nebraska Reha || 
 |-
-| 2 || 2 || [[Mehrfache Java Dateien#ISmartDialog.java|ISmartDialog.java]] || Reha301 Reha || 
+| 2 || 2 || ISmartDialog.java || Reha301 Reha || 
 |-
-| 2 || 2 || [[Mehrfache Java Dateien#IntTableCellRenderer.java|IntTableCellRenderer.java]] || RehaMail RehaSql || 
+| 2 || 2 || IntTableCellRenderer.java || RehaMail RehaSql || 
 |-
-| 2 || 2 || [[Mehrfache Java Dateien#IntTableCellEditor.java|IntTableCellEditor.java]] || RehaMail RehaSql || 
+| 2 || 2 || IntTableCellEditor.java || RehaMail RehaSql || 
 |-
-| 2 || 2 || [[Mehrfache Java Dateien#IconListRenderer.java|IconListRenderer.java]] || RehaMail Reha || 
+| 2 || 2 || IconListRenderer.java || RehaMail Reha || 
 |-
-| 2 || 2 || [[Mehrfache Java Dateien#FTPTools.java|FTPTools.java]] || TheraPiHilfe TheraPiUpdates || 
+| 2 || 2 || FTPTools.java || TheraPiHilfe TheraPiUpdates || 
 |-
-| 2 || 2 || [[Mehrfache Java Dateien#ExUndHop.java|ExUndHop.java]] || Reha TextB || 
+| 2 || 2 || ExUndHop.java || Reha TextB || 
 |-
-| 2 || 2 || [[Mehrfache Java Dateien#EmailSendenExtern.java|EmailSendenExtern.java]] || PiTool Reha || 
+| 2 || 2 || EmailSendenExtern.java || PiTool Reha || 
 |-
-| 2 || 2 || [[Mehrfache Java Dateien#Dta301CodeListen.java|Dta301CodeListen.java]] || Reha301 Reha || 
+| 2 || 2 || Dta301CodeListen.java || Reha301 Reha || 
 |-
-| 2 || 2 || [[Mehrfache Java Dateien#DragWin.java|DragWin.java]] || RehaMail Reha || 
+| 2 || 2 || DragWin.java || RehaMail Reha || 
 |-
-| 2 || 2 || [[Mehrfache Java Dateien#datFunk.java|datFunk.java]] || GeburtstagsBriefe TheraPiHilfe || 
+| 2 || 2 || datFunk.java || GeburtstagsBriefe TheraPiHilfe || 
 |-
-| 2 || 2 || [[Mehrfache Java Dateien#DateTableCellRenderer.java|DateTableCellRenderer.java]] || RehaMail RehaSql || 
+| 2 || 2 || DateTableCellRenderer.java || RehaMail RehaSql || 
 |-
-| 2 || 2 || [[Mehrfache Java Dateien#Constants.java|Constants.java]] || Nebraska Nebraska || 
+| 2 || 2 || Constants.java || Nebraska Nebraska || 
 |-
-| 2 || 2 || [[Mehrfache Java Dateien#AusfallRechnung.java|AusfallRechnung.java]] || OpRgaf Reha || 
+| 2 || 2 || AusfallRechnung.java || OpRgaf Reha || 
 |-
-| 2 || 2 || [[Mehrfache Java Dateien#ArztNeuKurz.java|ArztNeuKurz.java]] || Reha301 Reha || 
+| 2 || 2 || ArztNeuKurz.java || Reha301 Reha || 
 |-
-| 2 || 2 || [[Mehrfache Java Dateien#ArztBausteine.java|ArztBausteine.java]] || ArztBaustein Reha || 
+| 2 || 2 || ArztBausteine.java || ArztBaustein Reha || 
 |-
-| 2 || 2 || [[Mehrfache Java Dateien#ArztAuswahl.java|ArztAuswahl.java]] || Reha301 Reha || 
+| 2 || 2 || ArztAuswahl.java || Reha301 Reha || 
 |-
-| 2 || 2 || [[Mehrfache Java Dateien#AePlayWave.java|AePlayWave.java]] || BMIRechner Reha || 
+| 2 || 2 || AePlayWave.java || BMIRechner Reha || 
 |-
-| 2 || 2 || [[Mehrfache Java Dateien#AdressTools.java|AdressTools.java]] || OpRgaf Reha || 
+| 2 || 2 || AdressTools.java || OpRgaf Reha || 
 |-
-| 2 || 2 || [[Mehrfache Java Dateien#AaarghHinweis.java|AaarghHinweis.java]] || RehaMail Reha || 
+| 2 || 2 || AaarghHinweis.java || RehaMail Reha || 
 |}
+</nowiki>
 
-==== AaarghHinweis.java ====
+* AaarghHinweis.java
  RehaMail/src/rehaMail/AaarghHinweis.java
  Reha/src/dialoge/AaarghHinweis.java
 
-==== AbrechnungDrucken.java ====
+* AbrechnungDrucken.java
  OffenePosten/src/rehaBillEdit/AbrechnungDrucken.java
  RehaBillEdit/src/rehaBillEdit/AbrechnungDrucken.java
  Reha/src/abrechnung/AbrechnungDrucken.java
 
-==== AdressTools.java ====
+* AdressTools.java
  OpRgaf/src/opRgaf/AdressTools.java
  Reha/src/systemTools/AdressTools.java
 
-==== AePlayWave.java ====
+* AePlayWave.java
  BMIRechner/src/Tools/AePlayWave.java
  Reha/src/wecker/AePlayWave.java
 
-==== ArztAuswahl.java ====
+* ArztAuswahl.java
  Reha301/src/dialoge/ArztAuswahl.java
  Reha/src/patientenFenster/ArztAuswahl.java
 
-==== ArztBausteine.java ====
+* ArztBausteine.java
  ArztBaustein/src/arztBausteine/ArztBausteine.java
  Reha/src/entlassBerichte/ArztBausteine.java
 
-==== ArztNeuKurz.java ====
+* ArztNeuKurz.java
  Reha301/src/dialoge/ArztNeuKurz.java
  Reha/src/patientenFenster/ArztNeuKurz.java
 
-==== AusfallRechnung.java ====
+* AusfallRechnung.java
  OpRgaf/src/opRgaf/AusfallRechnung.java
  Reha/src/org/therapi/reha/patient/AusfallRechnung.java
 
-==== BegleitzettelDrucken.java ====
+* BegleitzettelDrucken.java
  OffenePosten/src/rehaBillEdit/BegleitzettelDrucken.java
  RehaBillEdit/src/rehaBillEdit/BegleitzettelDrucken.java
  Reha/src/abrechnung/BegleitzettelDrucken.java
 
-==== ButtonTools.java ====
+* ButtonTools.java
  Nebraska/src/org/thera_pi/nebraska/gui/utils/ButtonTools.java
  Nebraska/src/utils/ButtonTools.java
  OffenePosten/src/Tools/ButtonTools.java
@@ -208,16 +208,16 @@ haMail Reha ||
  RehaUrlaub/src/Tools/ButtonTools.java
  TheraPiDBAdmin/src/therapiDBAdmin/ButtonTools.java
 
-==== Colors.java ====
+* Colors.java
  Reha301/src/Tools/Colors.java
  RehaMail/src/Tools/Colors.java
  Reha/src/systemTools/Colors.java
 
-==== Constants.java ====
+* Constants.java
  Nebraska/src/nebraska/Constants.java
  Nebraska/src/org/thera_pi/nebraska/gui/Constants.java
 
-==== DateFieldDocument.java ====
+* DateFieldDocument.java
  OffenePosten/src/offenePosten/DateFieldDocument.java
  OffenePosten/src/rehaBillEdit/DateFieldDocument.java
  OpRgaf/src/opRgaf/DateFieldDocument.java
@@ -227,7 +227,7 @@ haMail Reha ||
  RehaSql/src/rehaSql/DateFieldDocument.java
  Reha/src/jxTableTools/DateFieldDocument.java
 
-==== DateInputVerifier.java ====
+* DateInputVerifier.java
  OffenePosten/src/offenePosten/DateInputVerifier.java
  OffenePosten/src/rehaBillEdit/DateInputVerifier.java
  OffenePosten/src/Tools/DateInputVerifier.java
@@ -238,7 +238,7 @@ haMail Reha ||
  RehaSql/src/rehaSql/DateInputVerifier.java
  Reha/src/jxTableTools/DateInputVerifier.java
 
-==== DateTableCellEditor.java ====
+* DateTableCellEditor.java
  OffenePosten/src/offenePosten/DateTableCellEditor.java
  OffenePosten/src/rehaBillEdit/DateTableCellEditor.java
  OpRgaf/src/opRgaf/DateTableCellEditor.java
@@ -248,13 +248,18 @@ haMail Reha ||
  RehaSql/src/rehaSql/DateTableCellEditor.java
  Reha/src/jxTableTools/DateTableCellEditor.java
 
-==== DateTableCellRenderer.java ====
+* DateTableCellRenderer.java
  RehaMail/src/Tools/DateTableCellRenderer.java
  RehaSql/src/rehaSql/DateTableCellRenderer.java
 
-==== DatFunk.java ====
+* DatFunk.java
  BMIRechner/src/Tools/DatFunk.java
  FahrdienstExporter/src/tools/DatFunk.java
+
+* datFunk.java
+ GeburtstagsBriefe/src/gBriefe/datFunk.java
+
+* DatFunk.java
  LVAEntlassmitteilung/src/lvaEntlassmitteilung/DatFunk.java
  Nebraska/src/org/thera_pi/nebraska/gui/utils/DatFunk.java
  Nebraska/src/utils/DatFunk.java
@@ -270,16 +275,15 @@ haMail Reha ||
  RehaStatistik/src/Tools/DatFunk.java
  RehaUrlaub/src/Tools/DatFunk.java
 
-==== datFunk.java ====
- GeburtstagsBriefe/src/gBriefe/datFunk.java
+* datFunk.java
  TheraPiHilfe/src/therapiHilfe/datFunk.java
 
-==== DatumTableCellEditor.java ====
+* DatumTableCellEditor.java
  OffenePosten/src/Tools/DatumTableCellEditor.java
  OpRgaf/src/Tools/DatumTableCellEditor.java
  Reha/src/jxTableTools/DatumTableCellEditor.java
 
-==== DblCellEditor.java ====
+* DblCellEditor.java
  OffenePosten/src/Tools/DblCellEditor.java
  OpRgaf/src/Tools/DblCellEditor.java
  Reha301/src/Tools/DblCellEditor.java
@@ -290,7 +294,7 @@ haMail Reha ||
  Reha/src/jxTableTools/DblCellEditor.java
  RehaUrlaub/src/Tools/DblCellEditor.java
 
-==== DoubleTableCellRenderer.java ====
+* DoubleTableCellRenderer.java
  OffenePosten/src/Tools/DoubleTableCellRenderer.java
  OpRgaf/src/Tools/DoubleTableCellRenderer.java
  Reha301/src/Tools/DoubleTableCellRenderer.java
@@ -301,37 +305,37 @@ haMail Reha ||
  Reha/src/jxTableTools/DoubleTableCellRenderer.java
  RehaUrlaub/src/Tools/DoubleTableCellRenderer.java
 
-==== DragWin.java ====
+* DragWin.java
  RehaMail/src/Tools/DragWin.java
  Reha/src/dialoge/DragWin.java
 
-==== Dta301CodeListen.java ====
+* Dta301CodeListen.java
  Reha301/src/reha301/Dta301CodeListen.java
  Reha/src/dta301/Dta301CodeListen.java
 
-==== EmailSendenExtern.java ====
+* EmailSendenExtern.java
  PiTool/src/einzigesPaket/EmailSendenExtern.java
  Reha/src/emailHandling/EmailSendenExtern.java
 
-==== ExUndHop.java ====
+* ExUndHop.java
  Reha/src/sqlTools/ExUndHop.java
  TextB/src/sqlTools/ExUndHop.java
 
-==== FileTools.java ====
+* FileTools.java
  Reha301/src/Tools/FileTools.java
  Reha/src/systemTools/FileTools.java
  RehaUrlaub/src/Tools/FileTools.java
  TheraPiHilfe/src/FileTools/FileTools.java
 
-==== FTPTools.java ====
+* FTPTools.java
  TheraPiHilfe/src/ftpTools/FTPTools.java
  TheraPiUpdates/src/org/thera_pi/updates/FTPTools.java
 
-==== IconListRenderer.java ====
+* IconListRenderer.java
  RehaMail/src/Tools/IconListRenderer.java
  Reha/src/systemTools/IconListRenderer.java
 
-==== INIFile.java ====
+* INIFile.java
  ArztBaustein/src/arztBausteine/INIFile.java
  BMIRechner/src/Tools/INIFile.java
  FahrdienstExporter/src/tools/INIFile.java
@@ -360,7 +364,7 @@ haMail Reha ||
  TheraPi/src/theraPi/INIFile.java
  TheraPiUpdates/src/org/thera_pi/updates/INIFile.java
 
-==== IntegerTools.java ====
+* IntegerTools.java
  ArztBaustein/src/arztBausteine/IntegerTools.java
  BMIRechner/src/Tools/IntegerTools.java
  LVAEntlassmitteilung/src/lvaEntlassmitteilung/IntegerTools.java
@@ -379,19 +383,19 @@ haMail Reha ||
  RehaWissen/src/rehaWissen/IntegerTools.java
  TextB/src/Tools/IntegerTools.java
 
-==== IntTableCellEditor.java ====
+* IntTableCellEditor.java
  RehaMail/src/Tools/IntTableCellEditor.java
  RehaSql/src/rehaSql/IntTableCellEditor.java
 
-==== IntTableCellRenderer.java ====
+* IntTableCellRenderer.java
  RehaMail/src/Tools/IntTableCellRenderer.java
  RehaSql/src/rehaSql/IntTableCellRenderer.java
 
-==== ISmartDialog.java ====
+* ISmartDialog.java
  Reha301/src/dialoge/ISmartDialog.java
  Reha/src/dialoge/ISmartDialog.java
 
-==== JCompTools.java ====
+* JCompTools.java
  ArztBaustein/src/arztBausteine/JCompTools.java
  BMIRechner/src/Tools/JCompTools.java
  ICDSuche/src/Suchen/JCompTools.java
@@ -409,11 +413,11 @@ haMail Reha ||
  TextB/src/Tools/JCompTools.java
  TheraPiUpdates/src/org/thera_pi/updates/JCompTools.java
 
-==== JLabelRenderer.java ====
+* JLabelRenderer.java
  Nebraska/src/utils/JLabelRenderer.java
  Reha/src/jxTableTools/JLabelRenderer.java
 
-==== JRtaCheckBox.java ====
+* JRtaCheckBox.java
  Nebraska/src/org/thera_pi/nebraska/gui/utils/JRtaCheckBox.java
  Nebraska/src/utils/JRtaCheckBox.java
  OffenePosten/src/Tools/JRtaCheckBox.java
@@ -426,7 +430,7 @@ haMail Reha ||
  Reha/src/systemTools/JRtaCheckBox.java
  RehaUrlaub/src/Tools/JRtaCheckBox.java
 
-==== JRtaComboBox.java ====
+* JRtaComboBox.java
  BMIRechner/src/Tools/JRtaComboBox.java
  LVAEntlassmitteilung/src/lvaEntlassmitteilung/JRtaComboBox.java
  OffenePosten/src/Tools/JRtaComboBox.java
@@ -438,7 +442,7 @@ haMail Reha ||
  Reha/src/systemTools/JRtaComboBox.java
  RehaUrlaub/src/Tools/JRtaComboBox.java
 
-==== JRtaRadioButton.java ====
+* JRtaRadioButton.java
  BMIRechner/src/Tools/JRtaRadioButton.java
  Nebraska/src/org/thera_pi/nebraska/gui/utils/JRtaRadioButton.java
  Nebraska/src/utils/JRtaRadioButton.java
@@ -447,7 +451,7 @@ haMail Reha ||
  Reha/src/systemTools/JRtaRadioButton.java
  TextB/src/Tools/JRtaRadioButton.java
 
-==== JRtaTextField.java ====
+* JRtaTextField.java
  ArztBaustein/src/arztBausteine/JRtaTextField.java
  BMIRechner/src/Tools/JRtaTextField.java
  LVAEntlassmitteilung/src/lvaEntlassmitteilung/JRtaTextField.java
@@ -466,32 +470,32 @@ haMail Reha ||
  RehaWissen/src/rehaWissen/JRtaTextField.java
  TextB/src/Tools/JRtaTextField.java
 
-==== KassenAuswahl.java ====
+* KassenAuswahl.java
  Reha301/src/dialoge/KassenAuswahl.java
  Reha/src/patientenFenster/KassenAuswahl.java
 
-==== KassenNeuKurz.java ====
+* KassenNeuKurz.java
  Reha301/src/dialoge/KassenNeuKurz.java
  Reha/src/patientenFenster/KassenNeuKurz.java
 
-==== KTraegerTools.java ====
+* KTraegerTools.java
  Reha301/src/Tools/KTraegerTools.java
  Reha/src/krankenKasse/KTraegerTools.java
 
-==== LadeProg.java ====
+* LadeProg.java
  PDFLoader/src/pdftest2/LadeProg.java
  Reha/src/org/therapi/reha/patient/LadeProg.java
 
-==== LeistungTools.java ====
+* LeistungTools.java
  OpRgaf/src/Tools/LeistungTools.java
  Reha/src/systemTools/LeistungTools.java
 
-==== ListenerTools.java ====
+* ListenerTools.java
  Reha301/src/Tools/ListenerTools.java
  RehaMail/src/Tools/ListenerTools.java
  Reha/src/systemTools/ListenerTools.java
 
-==== MitteRenderer.java ====
+* MitteRenderer.java
  Nebraska/src/utils/MitteRenderer.java
  OffenePosten/src/Tools/MitteRenderer.java
  OpRgaf/src/Tools/MitteRenderer.java
@@ -503,11 +507,11 @@ haMail Reha ||
  Reha/src/jxTableTools/MitteRenderer.java
  RehaUrlaub/src/Tools/MitteRenderer.java
 
-==== MultiLineLabel.java ====
+* MultiLineLabel.java
  Nebraska/src/org/thera_pi/nebraska/gui/utils/MultiLineLabel.java
  Nebraska/src/utils/MultiLineLabel.java
 
-==== OOTools.java ====
+* OOTools.java
  ArztBaustein/src/arztBausteine/OOTools.java
  OffenePosten/src/Tools/OOTools.java
  OpRgaf/src/Tools/OOTools.java
@@ -520,43 +524,43 @@ haMail Reha ||
  RehaStatistik/src/Tools/OOTools.java
  RehaUrlaub/src/Tools/OOTools.java
 
-==== PatTools.java ====
+* PatTools.java
  OffenePosten/src/Tools/PatTools.java
  RehaBillEdit/src/Tools/PatTools.java
  Reha/src/stammDatenTools/PatTools.java
 
-==== PDFDrucker.java ====
+* PDFDrucker.java
  Nebraska/src/pdfDrucker/PDFDrucker.java
  PDFDrucker/src/pdfDrucker/PDFDrucker.java
 
-==== PDFPrintPage.java ====
+* PDFPrintPage.java
  Nebraska/src/pdfDrucker/PDFPrintPage.java
  PDFDrucker/src/pdfDrucker/PDFPrintPage.java
  Reha/src/pdfDrucker/PDFPrintPage.java
 
-==== PDFTools.java ====
+* PDFTools.java
  LVAEntlassmitteilung/src/lvaEntlassmitteilung/PDFTools.java
  PDFLoader/src/pdftest2/PDFTools.java
  Reha/src/pdfTools/PDFTools.java
 
-==== PinPanel.java ====
+* PinPanel.java
  Reha301/src/dialoge/PinPanel.java
  RehaMail/src/Tools/PinPanel.java
  Reha/src/dialoge/PinPanel.java
 
-==== ReaderStart.java ====
+* ReaderStart.java
  RehaMail/src/Tools/ReaderStart.java
  Reha/src/systemTools/ReaderStart.java
 
-==== Rechte.java ====
+* Rechte.java
  RehaMail/src/Tools/Rechte.java
  Reha/src/rechteTools/Rechte.java
 
-==== RehaBillPanel.java ====
+* RehaBillPanel.java
  OffenePosten/src/rehaBillEdit/RehaBillPanel.java
  RehaBillEdit/src/rehaBillEdit/RehaBillPanel.java
 
-==== RehaIOMessages.java ====
+* RehaIOMessages.java
  OffenePosten/src/RehaIO/RehaIOMessages.java
  OpRgaf/src/RehaIO/RehaIOMessages.java
  Reha301/src/reha301Panels/RehaIOMessages.java
@@ -565,33 +569,33 @@ haMail Reha ||
  RehaSql/src/RehaIO/RehaIOMessages.java
  Reha/src/hauptFenster/RehaIOMessages.java
 
-==== RehaReverseServer.java ====
+* RehaReverseServer.java
  OffenePosten/src/RehaIO/RehaReverseServer.java
  OpRgaf/src/RehaIO/RehaReverseServer.java
  Reha301/src/reha301/RehaReverseServer.java
  RehaMail/src/RehaIO/RehaReverseServer.java
  RehaSql/src/RehaIO/RehaReverseServer.java
 
-==== RehaSmartDialog.java ====
+* RehaSmartDialog.java
  Reha301/src/dialoge/RehaSmartDialog.java
  Reha/src/dialoge/RehaSmartDialog.java
 
-==== RehaTPEventClass.java ====
+* RehaTPEventClass.java
  Reha301/src/events/RehaTPEventClass.java
  RehaMail/src/Tools/RehaTPEventClass.java
  Reha/src/events/RehaTPEventClass.java
 
-==== RehaTPEvent.java ====
+* RehaTPEvent.java
  Reha301/src/events/RehaTPEvent.java
  RehaMail/src/Tools/RehaTPEvent.java
  Reha/src/events/RehaTPEvent.java
 
-==== RehaTPEventListener.java ====
+* RehaTPEventListener.java
  Reha301/src/events/RehaTPEventListener.java
  RehaMail/src/Tools/RehaTPEventListener.java
  Reha/src/events/RehaTPEventListener.java
 
-==== RezTools.java ====
+* RezTools.java
  OffenePosten/src/Tools/RezTools.java
  Reha301/src/Tools/RezTools.java
  RehaBillEdit/src/Tools/RezTools.java
@@ -601,22 +605,22 @@ haMail Reha ||
  Reha/src/stammDatenTools/RezTools.java
  RehaUrlaub/src/Tools/RezTools.java
 
-==== RWJedeIni.java ====
+* RWJedeIni.java
  Reha/src/systemEinstellungen/RWJedeIni.java
  TheraPiDBAdmin/src/therapiDBAdmin/RWJedeIni.java
 
-==== SocketClient.java ====
+* SocketClient.java
  OffenePosten/src/RehaIO/SocketClient.java
  OpRgaf/src/RehaIO/SocketClient.java
  Reha301/src/reha301/SocketClient.java
  RehaMail/src/RehaIO/SocketClient.java
  RehaSql/src/RehaIO/SocketClient.java
 
-==== SplashInhalt.java ====
+* SplashInhalt.java
  RehaxSwing/src/splashWin/SplashInhalt.java
  TheraPi/src/theraPi/SplashInhalt.java
 
-==== SqlInfo.java ====
+* SqlInfo.java
  ArztBaustein/src/arztBausteine/SqlInfo.java
  ICDSuche/src/Suchen/SqlInfo.java
  OffenePosten/src/Tools/SqlInfo.java
@@ -633,7 +637,7 @@ haMail Reha ||
  TextB/src/sqlTools/SqlInfo.java
  TheraPiUpdates/src/org/thera_pi/updates/SqlInfo.java
 
-==== StringTools.java ====
+* StringTools.java
  ArztBaustein/src/arztBausteine/StringTools.java
  BMIRechner/src/Tools/StringTools.java
  GeburtstagsBriefe/src/gBriefe/StringTools.java
@@ -654,20 +658,20 @@ haMail Reha ||
  RehaWissen/src/rehaWissen/StringTools.java
  TextB/src/Tools/StringTools.java
 
-==== SystemConfig.java ====
+* SystemConfig.java
  Reha/src/systemEinstellungen/SystemConfig.java
  RehaWissen/src/rehaWissen/SystemConfig.java
 
-==== SystemEinstellungen.java ====
+* SystemEinstellungen.java
  BMIRechner/src/Tools/SystemEinstellungen.java
  TextB/src/sqlTools/SystemEinstellungen.java
 
-==== SystemPreislisten.java ====
+* SystemPreislisten.java
  Reha301/src/Tools/SystemPreislisten.java
  Reha/src/systemEinstellungen/SystemPreislisten.java
  RehaStatistik/src/Tools/SystemPreislisten.java
 
-==== TableTool.java ====
+* TableTool.java
  ArztBaustein/src/arztBausteine/TableTool.java
  OffenePosten/src/Tools/TableTool.java
  OpRgaf/src/Tools/TableTool.java
@@ -679,18 +683,18 @@ haMail Reha ||
  Reha/src/jxTableTools/TableTool.java
  RehaUrlaub/src/Tools/TableTool.java
 
-==== ToolsDialog.java ====
+* ToolsDialog.java
  RehaMail/src/Tools/ToolsDialog.java
  Reha/src/dialoge/ToolsDialog.java
 
-==== UIFSplitPane.java ====
+* UIFSplitPane.java
  ArztBaustein/src/arztBausteine/UIFSplitPane.java
  RehaMail/src/Tools/UIFSplitPane.java
  Reha/src/hauptFenster/UIFSplitPane.java
  RehaWissen/src/rehaWissen/UIFSplitPane.java
  TheraPiHilfe/src/therapiHilfe/UIFSplitPane.java
 
-==== Verschluesseln.java ====
+* Verschluesseln.java
  ArztBaustein/src/arztBausteine/Verschluesseln.java
  GeburtstagsBriefe/src/gBriefe/Verschluesseln.java
  LVAEntlassmitteilung/src/lvaEntlassmitteilung/Verschluesseln.java
