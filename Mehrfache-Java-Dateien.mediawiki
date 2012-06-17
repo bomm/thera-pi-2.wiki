@@ -17,6 +17,8 @@ Hier ist eine Liste der Java-Dateien, die mehrfach vorkommen. Diese Dateien werd
 |-
 | 16 || 10 || DatFunk.java || BMIRechner FahrdienstExporter LVAEntlassmitteilung Nebraska Nebraska OffenePosten OpRgaf PDFLoader Reha301 RehaBillEdit RehaKassenbuch RehaMail RehaSql Reha RehaStatistik RehaUrlaub || 
 |-
+| 2 || 2 || datFunk.java || GeburtstagsBriefe TheraPiHilfe || 
+|-
 | 15 || 15 || SqlInfo.java || ArztBaustein ICDSuche OffenePosten OpRgaf PDFLoader Reha301 RehaBillEdit RehaKassenbuch RehaMail RehaSql Reha RehaStatistik RehaUrlaub TextB TheraPiUpdates || 
 |-
 | 13 || 5 || ButtonTools.java || Nebraska Nebraska OffenePosten OpRgaf Reha301 RehaBillEdit RehaKassenbuch RehaMail RehaSql Reha RehaStatistik RehaUrlaub TheraPiDBAdmin || 
@@ -132,8 +134,6 @@ Hier ist eine Liste der Java-Dateien, die mehrfach vorkommen. Diese Dateien werd
 | 2 || 2 || Dta301CodeListen.java || Reha301 Reha || 
 |-
 | 2 || 2 || DragWin.java || RehaMail Reha || 
-|-
-| 2 || 2 || datFunk.java || GeburtstagsBriefe TheraPiHilfe || 
 |-
 | 2 || 2 || DateTableCellRenderer.java || RehaMail RehaSql || 
 |-
