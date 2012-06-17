@@ -9,9 +9,9 @@ Hier ist eine Liste der Java-Dateien, die mehrfach vorkommen. Diese Dateien werd
 |-
 | 19 || 11 || StringTools.java || ArztBaustein BMIRechner GeburtstagsBriefe LVAEntlassmitteilung Nebraska Nebraska OffenePosten OpRgaf PDFLoader Reha301 RehaBillEdit RehaKassenbuch RehaMail RehaSql Reha RehaStatistik RehaUrlaub RehaWissen TextB || OK
 |-
-| 17 || 11 || JRtaTextField.java || ArztBaustein BMIRechner LVAEntlassmitteilung Nebraska Nebraska OffenePosten OpRgaf Reha301 RehaBillEdit RehaKassenbuch RehaMail RehaSql Reha RehaStatistik RehaUrlaub RehaWissen TextB || in Arbeit; setBorder() in Nebraska
+| 17 || 11 || JRtaTextField.java || ArztBaustein BMIRechner LVAEntlassmitteilung Nebraska Nebraska OffenePosten OpRgaf Reha301 RehaBillEdit RehaKassenbuch RehaMail RehaSql Reha RehaStatistik RehaUrlaub RehaWissen TextB || OK; setBorder() in Nebraska
 |-
-| 17 || 8 || IntegerTools.java || ArztBaustein BMIRechner LVAEntlassmitteilung Nebraska Nebraska OffenePosten OpRgaf Reha301 RehaBillEdit RehaKassenbuch RehaMail RehaSql Reha RehaStatistik RehaUrlaub RehaWissen TextB || 
+| 17 || 8 || IntegerTools.java || ArztBaustein BMIRechner LVAEntlassmitteilung Nebraska Nebraska OffenePosten OpRgaf Reha301 RehaBillEdit RehaKassenbuch RehaMail RehaSql Reha RehaStatistik RehaUrlaub RehaWissen TextB || in Arbeit
 |-
 | 16 || 7 || JCompTools.java || ArztBaustein BMIRechner ICDSuche Nebraska Nebraska OffenePosten OpRgaf Reha301 RehaBillEdit RehaKassenbuch RehaMail RehaSql Reha RehaUrlaub TextB TheraPiUpdates || 
 |-
