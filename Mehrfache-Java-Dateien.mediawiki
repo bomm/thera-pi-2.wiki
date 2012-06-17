@@ -15,11 +15,11 @@ Hier ist eine Liste der Java-Dateien, die mehrfach vorkommen. Diese Dateien werd
 |-
 | 16 || 7 || JCompTools.java || ArztBaustein BMIRechner ICDSuche Nebraska Nebraska OffenePosten OpRgaf Reha301 RehaBillEdit RehaKassenbuch RehaMail RehaSql Reha RehaUrlaub TextB TheraPiUpdates || OK; in Nebraska wurde JPanel statt JXPanel verwendet
 |-
-| 16 || 10 || DatFunk.java || BMIRechner FahrdienstExporter LVAEntlassmitteilung Nebraska Nebraska OffenePosten OpRgaf PDFLoader Reha301 RehaBillEdit RehaKassenbuch RehaMail RehaSql Reha RehaStatistik RehaUrlaub || in Arbeit
+| 16 || 10 || DatFunk.java || BMIRechner FahrdienstExporter LVAEntlassmitteilung Nebraska Nebraska OffenePosten OpRgaf PDFLoader Reha301 RehaBillEdit RehaKassenbuch RehaMail RehaSql Reha RehaStatistik RehaUrlaub || OK
 |-
-| 2 || 2 || datFunk.java || GeburtstagsBriefe TheraPiHilfe || in Arbeit
+| 2 || 2 || datFunk.java || GeburtstagsBriefe TheraPiHilfe || OK
 |-
-| 15 || 15 || SqlInfo.java || ArztBaustein ICDSuche OffenePosten OpRgaf PDFLoader Reha301 RehaBillEdit RehaKassenbuch RehaMail RehaSql Reha RehaStatistik RehaUrlaub TextB TheraPiUpdates || 
+| 15 || 15 || SqlInfo.java || ArztBaustein ICDSuche OffenePosten OpRgaf PDFLoader Reha301 RehaBillEdit RehaKassenbuch RehaMail RehaSql Reha RehaStatistik RehaUrlaub TextB TheraPiUpdates || in Arbeit
 |-
 | 13 || 5 || ButtonTools.java || Nebraska Nebraska OffenePosten OpRgaf Reha301 RehaBillEdit RehaKassenbuch RehaMail RehaSql Reha RehaStatistik RehaUrlaub TheraPiDBAdmin || 
 |-
