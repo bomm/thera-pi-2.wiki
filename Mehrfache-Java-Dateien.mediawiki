@@ -19,7 +19,7 @@ Hier ist eine Liste der Java-Dateien, die mehrfach vorkommen. Diese Dateien werd
 |-
 | 2 || 2 || datFunk.java || GeburtstagsBriefe TheraPiHilfe || OK
 |-
-| 15 || 15 || SqlInfo.java || ArztBaustein ICDSuche OffenePosten OpRgaf PDFLoader Reha301 RehaBillEdit RehaKassenbuch RehaMail RehaSql Reha RehaStatistik RehaUrlaub TextB TheraPiUpdates || größere Überarbeitung nötig wegen Zugriff auf projektabhängige Hauptklasse; in Reha außerdem Zugriff auf SystemConfig
+| 15 || 15 || SqlInfo.java || ArztBaustein ICDSuche OffenePosten OpRgaf PDFLoader Reha301 RehaBillEdit RehaKassenbuch RehaMail RehaSql Reha RehaStatistik RehaUrlaub TextB TheraPiUpdates || OFFEN; größere Überarbeitung nötig wegen Zugriff auf projektabhängige Hauptklasse; in Reha außerdem Zugriff auf SystemConfig
 |-
 | 13 || 5 || ButtonTools.java || Nebraska Nebraska OffenePosten OpRgaf Reha301 RehaBillEdit RehaKassenbuch RehaMail RehaSql Reha RehaStatistik RehaUrlaub TheraPiDBAdmin || OK
 |-
