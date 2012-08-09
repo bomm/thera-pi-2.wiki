@@ -1,4 +1,6 @@
-Hier ist eine Liste der Java-Dateien, die mehrfach vorkommen. Diese Dateien werden im Branch <tt>commoncode1</tt> vereinheitlicht.
+Hier ist eine Liste der Java-Dateien, die mehrfach vorkommen. Diese Dateien werden im Branch <tt>commoncode2</tt> <strike><tt>commoncode1</tt></strike> vereinheitlicht.
+
+Da bei einigen Klassen startke Abhängigkeiten zu Reha.java bestehen, wird die Vereinheitlichung zunächst unterbrochen. Da die hart codierten Verzeichnisse einen Teil der Abhängigkeiten bilden, wird zuerst die Arbeit aus dem Branch <tt>proghome1</tt> fortgesetzt.
 
 {|
 ! Anzahl !! unterschiedlich !! Datei !! Projekte !! erledigt / Bemerkung
