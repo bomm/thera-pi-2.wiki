@@ -1,0 +1,7 @@
+Der Branch <tt>master</tt> ist über bomm/thera-pi vom CVS des Thera-Pi-Projektes auf sourceforge übernommen. Dort werden keine anderweiteren Änderungen vorgenommen.
+
+Der Branch <tt>proghome1</tt> enthält gemeinsam nutzbare Funktionen, um die hart codierten Verzeichnisnamen im Code zu ersetzen. Damit ist es später möglich, die Verzeichnisstruktur an zentraler Stelle zu ändern. Die Verwendung dieser Funktionen ist bisher nur exemplarisch in <tt>Reha/src/abrechnung/AbrechnungGKV.java</tt> enthalten.
+
+Im Branch <tt>commoncode1</tt> wurde begonnen, duplizierte Codeteile in einer gemeinsam benutzbaren Bibliothek zusammenzufassen. In diesem Branch wird nicht mehr weitergearbeitet.
+
+Der Branch <tt>commoncode2</tt> ist eine Verlagerung von <tt>commoncode1</tt> auf den aktuellen Stand von <tt>master</tt>. Die Arbeit der Vereinheitlichung wird hier fortgesetzt.
