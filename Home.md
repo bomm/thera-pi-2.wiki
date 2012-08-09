@@ -7,3 +7,5 @@ Das Programm ist für das deutsche Gesundheitssystem ausgelegt und außerhalb vo
 [[Herkunft und Lizenzen der Bibliotheken]]
 
 [[Mehrfache Java Dateien]]
+
+[[Git Branches]]
