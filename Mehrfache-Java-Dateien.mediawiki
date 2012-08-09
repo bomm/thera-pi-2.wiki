@@ -23,7 +23,7 @@ Hier ist eine Liste der Java-Dateien, die mehrfach vorkommen. Diese Dateien werd
 |-
 | 13 || 5 || ButtonTools.java || Nebraska Nebraska OffenePosten OpRgaf Reha301 RehaBillEdit RehaKassenbuch RehaMail RehaSql Reha RehaStatistik RehaUrlaub TheraPiDBAdmin || OK
 |-
-| 11 || 11 || OOTools.java || ArztBaustein OffenePosten OpRgaf Reha301 RehaBillEdit RehaKassenbuch RehaMail RehaSql Reha RehaStatistik RehaUrlaub || 
+| 11 || 11 || OOTools.java || ArztBaustein OffenePosten OpRgaf Reha301 RehaBillEdit RehaKassenbuch RehaMail RehaSql Reha RehaStatistik RehaUrlaub || in Arbeit
 |-
 | 11 || 5 || JRtaCheckBox.java || Nebraska Nebraska OffenePosten OpRgaf Reha301 RehaBillEdit RehaKassenbuch RehaMail RehaSql Reha RehaUrlaub || 
 |-
@@ -87,7 +87,7 @@ Hier ist eine Liste der Java-Dateien, die mehrfach vorkommen. Diese Dateien werd
 |-
 | 2 || 2 || SystemEinstellungen.java || BMIRechner TextB || 
 |-
-| 2 || 2 || SystemConfig.java || Reha RehaWissen || 
+| 2 || 2 || SystemConfig.java || Reha RehaWissen || in Arbeit
 |-
 | 2 || 2 || SplashInhalt.java || RehaxSwing TheraPi || 
 |-
