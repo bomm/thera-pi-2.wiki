@@ -1,0 +1,73 @@
+Die Entwicklung von Thera-Pi benutzt derzeit ein CVS auf Sourceforge. Um die Daten in Git zu übernehmen, wird cvs2git verwendet. Dazu wird zuerst mittels `rsync` eine Kopie des CVS-Repositorys geholt:
+
+`thera-pi-rsync.sh`
+
+    #! /bin/sh
+    cd
+    rm -rf thera-pi-cvs-rsync.old
+    mv thera-pi-cvs-rsync thera-pi-cvs-rsync.old
+    cd thera-pi-cvs-rsync
+    rsync -av rsync://thera-pi.cvs.sourceforge.net/cvsroot/thera-pi .
+
+Aus der CVS-Kopie werden mittels cvs2git die Daten für einen Import in Git extrahiert. Da das CVS nur die Sourceforge-Benutzernamen enthält, werden diese mit dem Skript `thera-pi-rewrite-committer.awk` modifiziert.
+
+`thera-pi-cvs2git.sh`
+
+    #! /bin/sh
+    cvs2git --blobfile=$HOME/git-blob.dat --dumpfile=$HOME/git-dump.dat --username=cvs2git --encoding=utf8 --encoding=latin1 --encoding=cp1252 ~/thera-pi-cvs-rsync/thera-pi || exit $?
+    $HOME/thera-pi-rewrite-committer.awk $HOME/git-dump.dat >  $HOME/git-dump-new.dat || exit $?
+    cd  || exit $?
+    tar cvzf thera-pi-from-cvs.git.tar.gz thera-pi-from-cvs.git || exit $?
+    cd thera-pi-from-cvs.git || exit $?
+    cat $HOME/git-blob.dat $HOME/git-dump-new.dat | git fast-import || exit $?
+
+Dieses Skript ersetzt die Sourceforge-Benutzernamen als Committer durch Realnamen (soweit bekannt) und Sourceforge-E-Mail-Adressen. Die Realnamen wurden den Profil-Informationen auf Sourceforge bzw. dem Thera-Pi-Forum entnommen. Die E-Mail-Adressen wurden schematisch gebildet und nicht überprüft. (Deren Gültigkeit kann nicht gewährleistet werden.)
+
+thera-pi-rewrite-committer.awk
+
+    #! /usr/bin/awk -f
+    {
+      known=0;
+      email="<" $2 ">";
+      if(($1 == "committer") && ($3 == email)) {
+        $3 = "<" $2 "@users.sourceforge.net>";
+        switch($2) {
+        case "bomm":
+          $2 = "Bodo Meissner"; break;
+        case "esniper":
+          $2 = "Scott Nicol"; break;
+        case "nilsrott":
+          $2 = "Nils Rottgardt"; break;
+        case "esniperfrontend":
+          $2 = "John Eckert"; break;
+        case "leggewie":
+          $2 = "Rolf"; break;
+        case "cbreuning":
+          $2 = "Christian Breuning"; break;
+        case "obehmer":
+          $2 = "Oliver Behmer"; break;
+        case "pitpalme":
+          $2 = "Pit Palme"; break;
+        case "sonnenreich":
+          $2 = "Ralf Kramer"; break;
+        case "thera-pi":
+        case "steinhilber":
+          $2 = "Juergen Steinhilber"; break;
+        case "ernstlehmann":
+          $2 = "Ernst Lehmann"; break;
+        case "gross1":
+          $2 = "Alexander Gross"; break;
+        case "jannyp":
+          $2 = "Jann-Henrik Pflueger"; break;
+        case "witchcorp":
+          $2 = "Bianca Orth"; break;
+        case "root":
+        case "uid339452":
+          known=1;
+        default:
+          if(!known) print "WARNING: unknown user " $2 > "/dev/stderr"
+          $3 = email; break;
+        }
+      }
+      print;
+    }
