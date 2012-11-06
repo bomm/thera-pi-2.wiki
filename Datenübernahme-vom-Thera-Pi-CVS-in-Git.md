@@ -21,9 +21,9 @@ Aus der CVS-Kopie werden mittels cvs2git die Daten für einen Import in Git extr
     cd thera-pi-from-cvs.git || exit $?
     cat $HOME/git-blob.dat $HOME/git-dump-new.dat | git fast-import || exit $?
 
-Dieses Skript ersetzt die Sourceforge-Benutzernamen als Committer durch Realnamen (soweit bekannt) und Sourceforge-E-Mail-Adressen. Die Realnamen wurden den Profil-Informationen auf Sourceforge bzw. dem Thera-Pi-Forum entnommen. Die E-Mail-Adressen wurden schematisch gebildet und nicht überprüft. (Deren Gültigkeit kann nicht gewährleistet werden.)
+Dieses Skript ersetzt die Sourceforge-Benutzernamen als Committer durch Realnamen (soweit bekannt) und Sourceforge-E-Mail-Adressen. Die Realnamen wurden den Profil-Informationen auf Sourceforge bzw. dem Thera-Pi-Forum entnommen. Die E-Mail-Adressen wurden schematisch gebildet und nicht auf Gültigkeit überprüft. (Es sind möglicherweise auch Benutzernamen enthalten, die nicht im Thera-Pi-CVS vorkommen.)
 
-thera-pi-rewrite-committer.awk
+`thera-pi-rewrite-committer.awk`
 
     #! /usr/bin/awk -f
     {
@@ -34,16 +34,14 @@ thera-pi-rewrite-committer.awk
         switch($2) {
         case "bomm":
           $2 = "Bodo Meissner"; break;
-        case "esniper":
-          $2 = "Scott Nicol"; break;
-        case "nilsrott":
-          $2 = "Nils Rottgardt"; break;
-        case "esniperfrontend":
-          $2 = "John Eckert"; break;
-        case "leggewie":
-          $2 = "Rolf"; break;
         case "cbreuning":
           $2 = "Christian Breuning"; break;
+        case "ernstlehmann":
+          $2 = "Ernst Lehmann"; break;
+        case "gross1":
+          $2 = "Alexander Gross"; break;
+        case "jannyp":
+          $2 = "Jann-Henrik Pflueger"; break;
         case "obehmer":
           $2 = "Oliver Behmer"; break;
         case "pitpalme":
@@ -53,12 +51,6 @@ thera-pi-rewrite-committer.awk
         case "thera-pi":
         case "steinhilber":
           $2 = "Juergen Steinhilber"; break;
-        case "ernstlehmann":
-          $2 = "Ernst Lehmann"; break;
-        case "gross1":
-          $2 = "Alexander Gross"; break;
-        case "jannyp":
-          $2 = "Jann-Henrik Pflueger"; break;
         case "witchcorp":
           $2 = "Bianca Orth"; break;
         case "root":
