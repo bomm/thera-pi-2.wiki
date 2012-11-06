@@ -4,4 +4,4 @@ Der Branch <tt>proghome1</tt> enthält gemeinsam nutzbare Funktionen, um die har
 
 Im Branch <tt>commoncode1</tt> wurde begonnen, duplizierte Codeteile in einer gemeinsam benutzbaren Bibliothek zusammenzufassen. In diesem Branch wird nicht mehr weitergearbeitet.
 
-Der Branch <tt>commoncode2</tt> ist eine Verlagerung von <tt>commoncode1</tt> auf den aktuellen Stand von <tt>master</tt>. Die Arbeit der Vereinheitlichung wird hier fortgesetzt.
+Der Branch <tt>commoncode2</tt> ist eine Verlagerung von <tt>commoncode1</tt> auf einen neueren Stand von <tt>master</tt>. Die Arbeit der Vereinheitlichung wird hier fortgesetzt. Vor einer eventuellen Übernahme ins CVS muß dieser Branch wieder auf den aktuellen Stand von <tt>master</tt> umgesetzt werden.
