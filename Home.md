@@ -12,4 +12,6 @@ Der hier abgelegte Code ist ein Fork des Thera-Pi-Projektes mit dem Ziel, das Pr
 
 [[Git Branches]]
 
-[[Datenübernahme vom TheraPi CVS in Git]]
+[[Datenübernahme vom CVS in Git]]
+
+[[Verbesserungsmöglichkeiten]]
