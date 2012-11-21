@@ -15,4 +15,4 @@ Build-Ablauf automatisieren und Erstellung eines Installationspakets allein aus 
 
 Versionen in der Sourcecode-Verwaltung kennzeichnen. Damit wäre die Bereitstellung von Altversionen möglich, wenn dies einmal erforderlich ist, siehe Frage im Forum, ob irgendjemand noch eine Version vom xx.xx.xx hat.
 
-Anfrage bei BitRock, ob man statt einer Festlegung auf einen einzigen Namen eine Festlegung auf einen Präfic haben könnte. Die Installation von Bibliotheken und TheraPi unter dem gleichen Namen bringt wahrscheinlich die Software-Verwaltung von Windows und vielleicht auch die Anwender durcheinander.
+Anfrage bei BitRock, ob man statt einer Festlegung auf einen einzigen Namen eine Festlegung auf einen Präfix haben könnte. Die Installation von Bibliotheken und TheraPi unter dem gleichen Namen bringt wahrscheinlich die Software-Verwaltung von Windows und vielleicht auch die Anwender durcheinander.
