@@ -4,7 +4,7 @@ The program is tailored to the German health system and probably not very useful
 
 Das Programm ist für das deutsche Gesundheitssystem ausgelegt und außerhalb von Deutschland vermutlich nicht besonders nützlich. Derzeit sind alle Entwickler deutschsprachig, deshalb sind diese Seiten auf deutsch geschrieben.
 
-Der hier abgelegte Code ist ein Fork des Thera-Pi-Projektes mit dem Ziel, das Programm besser wartbar und leichter portierbar zu bekommen. Die Arbeit an dieser Parallelentwicklung ist vorerst eingestellt, weil derzeit versucht wird, eine bessere Team-Arbeit im Ursprungsprojekt zu ermöglichen.
+Der hier abgelegte Code ist ein Fork des Thera-Pi-Projektes mit dem Ziel, das Programm besser wartbar und leichter portierbar zu bekommen. Die Arbeit an dieser Parallelentwicklung ist jedoch vorerst eingestellt, weil einerseits der Aufwand zu groß wird und eine Zusammenführung mit dem Ursprungsprojekt inzwischen nicht mehr praktikabel erscheint, und andererseits die Versuche, eine bessere Team-Arbeit im Ursprungsprojekt zu erreichen, fehlgeschlagen sind.
 
 [[Herkunft und Lizenzen der Bibliotheken]]
 
