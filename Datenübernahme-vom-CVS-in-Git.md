@@ -39,6 +39,7 @@ Das folgende Skript ersetzt die Sourceforge-Benutzernamen als Committer durch Re
 
 **`thera-pi-rewrite-committer.awk`**
 
+
     #! /usr/bin/awk -f
     {
       known=0;
@@ -47,15 +48,15 @@ Das folgende Skript ersetzt die Sourceforge-Benutzernamen als Committer durch Re
         $3 = "<" $2 "@users.sourceforge.net>";
         switch($2) {
         case "bomm":
-          $2 = "Bodo Meissner"; break;
+          $2 = "Bodo"; break;
         case "cbreuning":
-          $2 = "Christian Breuning"; break;
+          break;
         case "ernstlehmann":
           $2 = "Ernst Lehmann"; break;
         case "gross1":
-          $2 = "Alexander Gross"; break;
+          break;
         case "jannyp":
-          $2 = "Jann-Henrik Pflueger"; break;
+          $2 = "JannyP"; break;
         case "obehmer":
           $2 = "Oliver Behmer"; break;
         case "pitpalme":
@@ -66,7 +67,11 @@ Das folgende Skript ersetzt die Sourceforge-Benutzernamen als Committer durch Re
         case "steinhilber":
           $2 = "Juergen Steinhilber"; break;
         case "witchcorp":
-          $2 = "Bianca Orth"; break;
+          break;
+        case "mcm-sf":
+          $2 = "McM"; break;
+        case "j1548":
+          $2 = "hjs"; break;
         case "root":
         case "uid339452":
           known=1;
